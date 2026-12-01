@@ -1,0 +1,1 @@
+# Ax-a-non-zero-vector.-And-x-has-many-solutions.
