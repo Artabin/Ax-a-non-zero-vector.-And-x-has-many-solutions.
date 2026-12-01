@@ -3,7 +3,7 @@
 
 A free, illustrated guide that makes the equation **Ax = b** something you can *see*, not just manipulate.
 
-📘 **[Read the PDF](Seeing%20Linear%20Systems%20-%20A%20Student's%20Guide%20to%20Ax%20%3D%20b.pdf)** (35 pages)
+📘 **[Read the PDF](Seeing%20Linear%20Systems%20-%20A%20Student's%20Guide%20to%20Ax%3Db%20(3).pdf)** (35 pages)
 
 ## The idea
 
